@@ -138,18 +138,98 @@ button:hover {
     padding: 20px 10px;
     margin-top: 30px;
     font-size: 14px;
-}footer {
-    background-color: #061a2b;
-    padding: 20px 10px;
-    margin-top: 30px;
-    border-top: 2px solid #00d4d4;
 }
 
-footer p {
-    background: transparent;
-    color: white;
-    padding: 5px;
-    margin: 5px 0;
-    font-size: 14px;
-    text-align: center;
+/* Marine Services Design */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
 }
+
+.service-card {
+    background: rgba(8, 30, 52, 0.95);
+    border: 1px solid #00d4df;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: white;
+}
+
+.service-card h3 {
+    color: #00d4df;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    background: transparent;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
